@@ -1,0 +1,458 @@
+/* --------------------- FONTS --------------------- */
+
+/* Geist & Geist Mono */
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap');
+
+.g-r, h3 {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.g-m {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.g-sb {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.gm-r {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gm-m {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* --------------------- General --------------------- */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Geist', sans-serif;
+  scroll-behavior: smooth;
+
+  --border-color: #464646;
+  --white-color: #f4f4f4;
+  --black-text-color: #201d1d;
+  --black-section-color: #000;
+}
+
+#root, body, html {
+  pointer-events: none;
+}
+
+.flex-hztl {
+    display: flex;
+}
+
+.flex-vert {
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  main, section, > footer {
+    pointer-events: auto;
+    overflow: hidden;
+    padding: 0 3rem;
+  }
+
+  main {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    z-index: -1;
+    color: var(--black-text-color);
+    background-color: var(--white-color);
+  }
+
+  section {
+    min-height: 100vh;
+    background-color: var(--black-section-color);
+    color: var(--white-color);
+  }
+
+  > footer {
+    min-height: 100vh;
+    background-color: var(--white-color);
+    color: var(--black-text-color);
+    position: relative;
+    z-index: 2;
+    padding: 3rem 0 0 0;
+  }
+}
+
+
+#background-logo {
+    position: absolute;
+    width: 110rem;
+    height: auto;
+    top: -20rem;
+    left: -20rem;
+    opacity: 3%;
+    z-index: -2;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  > header {
+    padding-top: 3rem;
+    justify-content: space-between;
+
+    > nav {
+      > a {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        padding: 0.2rem 0.5rem;
+        font-size: 2rem;
+      }
+
+      > a:not(:last-of-type) {
+        padding-right: 0;
+
+        &::after {
+          content: " ";
+          margin-left: 0.5rem;
+          display: inline-block;
+          width: 0.5rem;
+          height: 0.5rem;
+          background-color: var(--black-text-color);
+          border-radius: 100%;
+        }
+      }
+
+      > a > img {
+        margin-left: 0.5rem;
+      }
+    }
+  }
+
+  > div {
+    padding: 0 12vw;
+  }
+
+  hgroup#hero-hgroup {
+    margin-top: 20vh;
+    width: 50vw;
+
+    p {
+      font-size: 5vw;
+      line-height: 78%;
+      letter-spacing: -0.075ch;
+      margin-bottom: 1rem;
+      width: fit-content;
+
+      span.title {
+        display: inline-block;
+      }
+
+      span#for {
+        margin-top: 0.3rem;
+        margin-left: 0.2ch;
+      }
+
+      span.line {
+        overflow: hidden;
+        height: fit-content;
+        display: inline-block;
+      }
+    }
+
+    img {
+      width: 3vw;
+      height: auto;
+
+      &:not(:last-of-type) {
+        margin: 0 0.5rem;
+      }
+    }
+  }
+
+  .headshots {
+    flex: 1;
+    margin-top: 15vh;
+
+    figure {
+      width: 16vw;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+      }
+
+      &:not(:last-of-type) {
+        margin-right: 1.75vw;
+        transform: translateY(-2.5rem);
+      }
+    }
+  }
+
+  footer {
+    padding: 0 12vw;
+    margin-bottom: 5rem;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    height: 100%;
+    align-items: end;
+
+    > div {
+      p {
+        &:not(:last-of-type) {
+          margin-right: 11rem;
+        }
+
+        span {
+          color: #919090;
+        }
+      }
+    }
+  }
+}
+
+section {
+  font-size: 0.9vw;
+
+  h2 {
+    font-size: 6rem;
+    line-height: 90%;
+    letter-spacing: -0.05ch;
+  }
+
+  h3 {
+    white-space: nowrap;
+  }
+}
+
+.button {
+  display: flex;
+  width: fit-content;
+  height: fit-content;
+  align-items: center;
+  padding: 0.8rem 0.6rem;
+  cursor: pointer;
+
+  img {
+    margin-left: 1rem;
+  }
+
+  p, img {
+    &::selection {
+      background: none;
+    }
+  }
+}
+
+#root > footer {
+  display: flex;
+  flex-direction: column;
+
+  header {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #080808;
+
+    h2 {
+      font-size: 4vw;
+      line-height: 100%;
+      margin: auto;
+      width: fit-content;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+
+      :nth-child(1) {
+        padding-left: 8vw;
+      }
+
+      :nth-child(2) {
+        padding-left: 33vw;
+      }
+    }
+
+    .button {
+      margin-top: 2rem;
+      margin-right: 20vw;
+      font-size: 1.5rem;
+    }
+  }
+
+  h3 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  li {
+    font-size: 3rem;
+
+    &:not(:last-of-type) {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  h4 {
+    font-size: 1rem;
+    margin: 3rem 0;
+  }
+}
+
+.accordian {
+  .accordian-item {
+
+    div.accordian-item-a-openable { // Having the div specifier makes the cursor style more important than the one in .accordian-item-a
+      cursor: pointer;
+
+      &:hover {
+        border-top: 1px solid var(--bg-color);
+        background-color: var(--bg-color);
+        color: var(--text-color);
+
+        .accordian-item-a-text {
+
+          img {
+            margin-left: 3rem;
+          }
+        }
+      }
+    }
+    
+    .accordian-item-a {
+      border-top: 1px solid var(--border-color);
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 3rem;
+      cursor: default;
+      transition: background-color 0.1s ease-in-out;
+
+      img {
+        width: 3rem;
+        height: auto;
+        transition: transform 0.2s ease-in-out;
+      }
+
+      .accordian-item-a-text {
+        justify-content: start;
+        font-size: 3rem;
+        overflow: hidden;
+
+        img, p {
+          transition: margin-left ease-in-out 0.1s;
+          transform: translateX(-3rem);
+
+          &::selection {
+            background: none;
+          }
+        }
+      }
+    }
+
+    &:last-of-type {
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .accordian-item-body-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.2s ease-in-out;
+
+      .accordian-item-body-wrapper-inner {
+        overflow: hidden;
+
+        .accordian-item-body {
+          margin: 0 3rem;
+          justify-content: space-between;
+          align-items: end;
+          margin-bottom: 2rem;
+
+          .accordian-item-body-text {
+            width: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+
+section#section-start {
+  border-bottom: 1px solid var(--border-color);
+  padding-left: 0;
+
+  > div {
+    width: 50%;
+  }
+
+  > div:nth-child(1) {
+    border-right: 1px solid var(--border-color);
+
+    div.content-wrapper {
+      padding: 3rem;
+      border-bottom: 1px solid var(--border-color);
+
+      article {
+        margin-left: 4rem;
+      }
+
+      .button {
+        margin-top: 3rem;
+      }
+    }
+  }
+
+  > div:nth-child(2) {
+    margin-top: 10rem;
+    padding: 3rem;
+  }
+}
+
+.showcase-img {
+  width: fit-content;
+  margin-bottom: 3rem;
+
+  > img {
+    max-height: 60rem;
+    max-width: 100%;
+  }
+
+  p {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  > figcaption {
+    justify-content: space-between;
+
+    > div {
+      p:nth-child(1) { // (n) indicator
+        margin-right: 2rem;
+      }
+    }
+  }
+}

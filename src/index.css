@@ -1,0 +1,387 @@
+/* --------------------- FONTS --------------------- */
+/* Geist & Geist Mono */
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap");
+.g-r, h3 {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.g-m {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.g-sb {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.gm-r {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gm-m {
+  font-family: "Geist Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* --------------------- General --------------------- */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Geist", sans-serif;
+  scroll-behavior: smooth;
+  --border-color: #464646;
+  --white-color: #f4f4f4;
+  --black-text-color: #201d1d;
+  --black-section-color: #000;
+}
+
+#root, body, html {
+  pointer-events: none;
+}
+
+.flex-hztl {
+  display: flex;
+}
+
+.flex-vert {
+  display: flex;
+  flex-direction: column;
+}
+
+#root main, #root section, #root > footer {
+  pointer-events: auto;
+  overflow: hidden;
+  padding: 0 3rem;
+}
+#root main {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  z-index: -1;
+  color: var(--black-text-color);
+  background-color: var(--white-color);
+}
+#root section {
+  min-height: 100vh;
+  background-color: var(--black-section-color);
+  color: var(--white-color);
+}
+#root > footer {
+  min-height: 100vh;
+  background-color: var(--white-color);
+  color: var(--black-text-color);
+  position: relative;
+  z-index: 2;
+  padding: 3rem 0 0 0;
+}
+
+#background-logo {
+  position: absolute;
+  width: 110rem;
+  height: auto;
+  top: -20rem;
+  left: -20rem;
+  opacity: 3%;
+  z-index: -2;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+main > header {
+  padding-top: 3rem;
+  justify-content: space-between;
+}
+main > header > nav > a {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 0.2rem 0.5rem;
+  font-size: 2rem;
+}
+main > header > nav > a:not(:last-of-type) {
+  padding-right: 0;
+}
+main > header > nav > a:not(:last-of-type)::after {
+  content: " ";
+  margin-left: 0.5rem;
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: var(--black-text-color);
+  border-radius: 100%;
+}
+main > header > nav > a > img {
+  margin-left: 0.5rem;
+}
+main > div {
+  padding: 0 12vw;
+}
+main hgroup#hero-hgroup {
+  margin-top: 20vh;
+  width: 50vw;
+}
+main hgroup#hero-hgroup p {
+  font-size: 5vw;
+  line-height: 78%;
+  letter-spacing: -0.075ch;
+  margin-bottom: 1rem;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+main hgroup#hero-hgroup p span.title {
+  display: inline-block;
+}
+main hgroup#hero-hgroup p span#for {
+  margin-top: 0.3rem;
+  margin-left: 0.2ch;
+}
+main hgroup#hero-hgroup p span.line {
+  overflow: hidden;
+  height: -moz-fit-content;
+  height: fit-content;
+  display: inline-block;
+}
+main hgroup#hero-hgroup img {
+  width: 3vw;
+  height: auto;
+}
+main hgroup#hero-hgroup img:not(:last-of-type) {
+  margin: 0 0.5rem;
+}
+main .headshots {
+  flex: 1;
+  margin-top: 15vh;
+}
+main .headshots figure {
+  width: 16vw;
+  overflow: hidden;
+}
+main .headshots figure img {
+  width: 100%;
+}
+main .headshots figure:not(:last-of-type) {
+  margin-right: 1.75vw;
+  transform: translateY(-2.5rem);
+}
+main footer {
+  padding: 0 12vw;
+  margin-bottom: 5rem;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  height: 100%;
+  align-items: end;
+}
+main footer > div p:not(:last-of-type) {
+  margin-right: 11rem;
+}
+main footer > div p span {
+  color: #919090;
+}
+
+section {
+  font-size: 0.9vw;
+}
+section h2 {
+  font-size: 6rem;
+  line-height: 90%;
+  letter-spacing: -0.05ch;
+}
+section h3 {
+  white-space: nowrap;
+}
+
+.button {
+  display: flex;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  align-items: center;
+  padding: 0.8rem 0.6rem;
+  cursor: pointer;
+}
+.button img {
+  margin-left: 1rem;
+}
+.button p::-moz-selection, .button img::-moz-selection {
+  background: none;
+}
+.button p::selection, .button img::selection {
+  background: none;
+}
+
+#root > footer {
+  display: flex;
+  flex-direction: column;
+}
+#root > footer header {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #080808;
+}
+#root > footer header h2 {
+  font-size: 4vw;
+  line-height: 100%;
+  margin: auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+#root > footer header h2 :nth-child(1) {
+  padding-left: 8vw;
+}
+#root > footer header h2 :nth-child(2) {
+  padding-left: 33vw;
+}
+#root > footer header .button {
+  margin-top: 2rem;
+  margin-right: 20vw;
+  font-size: 1.5rem;
+}
+#root > footer h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+#root > footer ul {
+  list-style: none;
+}
+#root > footer li {
+  font-size: 3rem;
+}
+#root > footer li:not(:last-of-type) {
+  margin-bottom: 0.5rem;
+}
+#root > footer h4 {
+  font-size: 1rem;
+  margin: 3rem 0;
+}
+
+.accordian .accordian-item div.accordian-item-a-openable {
+  cursor: pointer;
+}
+.accordian .accordian-item div.accordian-item-a-openable:hover {
+  border-top: 1px solid var(--bg-color);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+.accordian .accordian-item div.accordian-item-a-openable:hover .accordian-item-a-text img {
+  margin-left: 3rem;
+}
+.accordian .accordian-item .accordian-item-a {
+  border-top: 1px solid var(--border-color);
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  cursor: default;
+  transition: background-color 0.1s ease-in-out;
+}
+.accordian .accordian-item .accordian-item-a img {
+  width: 3rem;
+  height: auto;
+  transition: transform 0.2s ease-in-out;
+}
+.accordian .accordian-item .accordian-item-a .accordian-item-a-text {
+  justify-content: start;
+  font-size: 3rem;
+  overflow: hidden;
+}
+.accordian .accordian-item .accordian-item-a .accordian-item-a-text img, .accordian .accordian-item .accordian-item-a .accordian-item-a-text p {
+  transition: margin-left ease-in-out 0.1s;
+  transform: translateX(-3rem);
+}
+.accordian .accordian-item .accordian-item-a .accordian-item-a-text img::-moz-selection, .accordian .accordian-item .accordian-item-a .accordian-item-a-text p::-moz-selection {
+  background: none;
+}
+.accordian .accordian-item .accordian-item-a .accordian-item-a-text img::selection, .accordian .accordian-item .accordian-item-a .accordian-item-a-text p::selection {
+  background: none;
+}
+.accordian .accordian-item:last-of-type {
+  border-bottom: 1px solid var(--border-color);
+}
+.accordian .accordian-item .accordian-item-body-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.2s ease-in-out;
+}
+.accordian .accordian-item .accordian-item-body-wrapper .accordian-item-body-wrapper-inner {
+  overflow: hidden;
+}
+.accordian .accordian-item .accordian-item-body-wrapper .accordian-item-body-wrapper-inner .accordian-item-body {
+  margin: 0 3rem;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 2rem;
+}
+.accordian .accordian-item .accordian-item-body-wrapper .accordian-item-body-wrapper-inner .accordian-item-body .accordian-item-body-text {
+  width: 50%;
+}
+
+section#section-start {
+  border-bottom: 1px solid var(--border-color);
+  padding-left: 0;
+}
+section#section-start > div {
+  width: 50%;
+}
+section#section-start > div:nth-child(1) {
+  border-right: 1px solid var(--border-color);
+}
+section#section-start > div:nth-child(1) div.content-wrapper {
+  padding: 3rem;
+  border-bottom: 1px solid var(--border-color);
+}
+section#section-start > div:nth-child(1) div.content-wrapper article {
+  margin-left: 4rem;
+}
+section#section-start > div:nth-child(1) div.content-wrapper .button {
+  margin-top: 3rem;
+}
+section#section-start > div:nth-child(2) {
+  margin-top: 10rem;
+  padding: 3rem;
+}
+
+.showcase-img {
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-bottom: 3rem;
+}
+.showcase-img > img {
+  max-height: 60rem;
+  max-width: 100%;
+}
+.showcase-img p {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.showcase-img > figcaption {
+  justify-content: space-between;
+}
+.showcase-img > figcaption > div p:nth-child(1) {
+  margin-right: 2rem;
+}/*# sourceMappingURL=Index.css.map */
